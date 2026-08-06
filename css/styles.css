@@ -1,16 +1,16 @@
 :root {
-  --color-navy: #1a2a3a;
-  --color-navy-dark: #101c28;
-  --color-gold: #b8935f;
-  --color-gold-dark: #9a7847;
-  --color-text: #2b2b2b;
+  --color-navy: #1c2e5d;
+  --color-navy-dark: #0f0f0f;
+  --color-gold: #b39a33;
+  --color-gold-dark: #927f2b;
+  --color-text: #0f0f0f;
   --color-muted: #6b7280;
   --color-bg: #ffffff;
-  --color-bg-alt: #f6f5f2;
+  --color-bg-alt: #f8fdf6;
   --color-border: #e2e0da;
   --max-width: 1140px;
-  --font-serif: Georgia, 'Times New Roman', Times, serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-serif: 'Tektur', var(--font-sans);
+  --font-sans: 'Kanit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
 }
 
 * {
@@ -101,17 +101,9 @@ a {
 }
 
 .brand-mark {
-  width: 38px;
-  height: 38px;
-  border: 2px solid var(--color-gold);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-serif);
-  font-weight: 700;
-  color: var(--color-gold);
-  font-size: 1rem;
+  width: auto;
+  height: 36px;
+  display: block;
 }
 
 .brand-name {
