@@ -102,8 +102,11 @@ a {
 
 .brand-mark {
   width: auto;
-  height: 36px;
+  height: 28px;
   display: block;
+  background: var(--color-bg-alt);
+  padding: 7px 9px;
+  border-radius: 6px;
 }
 
 .brand-name {
